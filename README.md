@@ -2,7 +2,7 @@
 
 paritycap estimates how much faster the transistors in a small solar inverter wear out from heating and cooling at one Indian site than at another, and finds the AC power limit that would even them out. It takes five years of hourly ERA5 weather for a point, from the Open-Meteo archive, runs it through a 3 kW single-phase inverter built around one datasheet transistor, counts the thermal cycles and applies two published lifetime models.
 
-Chaining weather, losses, a thermal network, cycle counting and a lifetime model is established practice, and public code already does it. What I did not find elsewhere, in a few web and GitHub searches on 12 December 2026, is the last step: a comparison across India's climate zones and, for each site, the power cap that brings its wear rate back to that of a mild reference site, Bengaluru, with the energy that cap costs.
+Chaining weather, losses, a thermal network, cycle counting and a lifetime model is established practice, and public code already does it. A few web and GitHub searches on 12 December 2026 did not find the last step elsewhere: a comparison across India's climate zones and, for each site, the power cap that brings its wear rate back to that of a mild reference site, Bengaluru, with the energy that cap costs.
 
 ## What it found
 
@@ -99,7 +99,7 @@ Full output, including the two stress tests (partly cloudy hours and a sunlight 
 
 - Kshatri et al., "Reliability-oriented performance evaluation of PV inverters using wide bandgap semiconductors", PLoS ONE 2026, [10.1371/journal.pone.0346925](https://doi.org/10.1371/journal.pone.0346925). The closest study: one site in Telangana with one-minute data. It names other sites and climate zones as future work.
 - Sangwongwanich, Yang, Sera and Blaabjerg, "Lifetime Evaluation of Grid-Connected PV Inverters Considering Panel Degradation Rates and Installation Sites", IEEE Transactions on Power Electronics 2018, [10.1109/TPEL.2017.2678169](https://doi.org/10.1109/TPEL.2017.2678169). The mission-profile method and the SKiM63 constants used here.
-- Sangwongwanich, Yang, Sera and Blaabjerg, "Mission Profile-Oriented Control for Reliability and Lifetime of Photovoltaic Inverters", IEEE Transactions on Industry Applications, [10.1109/TIA.2019.2947227](https://doi.org/10.1109/TIA.2019.2947227). Limiting power for lifetime inside the controller; I saw its listing only.
+- Sangwongwanich, Yang, Sera and Blaabjerg, "Mission Profile-Oriented Control for Reliability and Lifetime of Photovoltaic Inverters", IEEE Transactions on Industry Applications, [10.1109/TIA.2019.2947227](https://doi.org/10.1109/TIA.2019.2947227). Limiting power for lifetime inside the controller; only its listing was read.
 - [venu131995/power-module-thermal-lifetime](https://github.com/venu131995/power-module-thermal-lifetime): the same kind of chain for a liquid-cooled inverter on six years of Swiss weather. It reports that published lifetime models differ by about 2,400 times on the same design.
 - [AnirudhKatoch/Electro-Thermal-Lifetime-Assessment-for-Inverter-Semiconductors-IGBTs-and-Diodes](https://github.com/AnirudhKatoch/Electro-Thermal-Lifetime-Assessment-for-Inverter-Semiconductors-IGBTs-and-Diodes): electro-thermal lifetime code from the Technical University of Munich.
 
